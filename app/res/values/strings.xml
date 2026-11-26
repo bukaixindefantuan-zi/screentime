@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">屏幕时间</string>
+    <string name="accessibility_desc">读取「健康使用设备」的使用统计页面，把各应用时长同步到屏幕时间。</string>
+</resources>

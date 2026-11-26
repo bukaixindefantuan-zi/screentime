@@ -1,0 +1,19 @@
+# 构建产物
+build/
+*.apk
+*.aab
+*.idsig
+classes/
+dex/
+
+# 签名与本地配置，禁止提交
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# 编辑器
+.idea/
+.vscode/
+*.iml
+.DS_Store
