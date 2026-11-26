@@ -55,7 +55,13 @@ KEYSTORE=~/my.jks bash tools/build.sh
 
 ## 截图
 
-> 待补：主界面、设置页、悬浮岛。放到 `docs/screenshots/`，README 里引用。
+主界面（今日总时长、应用排行、分时图）：
+
+![主界面](docs/screenshots/main.jpg)
+
+设置页与悬浮岛（顶部那条「微信 今日 3 小时 19 分」就是提醒）：
+
+![设置页与悬浮岛](docs/screenshots/settings.jpg)
 
 ## 许可证
 
